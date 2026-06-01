@@ -1,0 +1,90 @@
+[
+  {
+    "id": "free-ebook",
+    "name": "Limited-Time Free Ebook",
+    "category": "Lead magnet",
+    "headline": "Claim the quick guide for turning short-form views into leads, offers, and repeat clicks while this promotion is active.",
+    "cta": "Claim the free ebook",
+    "url": "free-ebook.html",
+    "commission": "Free download",
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "creator-template",
+    "name": "Free Creator Template",
+    "category": "Template",
+    "headline": "Copy the page structure for ebooks, beats, affiliate tools, and follow-up offers.",
+    "cta": "Get the template",
+    "url": "creator-template.html",
+    "commission": "Free template",
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "clickfunnels-99",
+    "name": "ClickFunnels",
+    "category": "Funnel builder",
+    "headline": "Launch an offer page before the next video goes live.",
+    "cta": "Start 3 months for $99",
+    "url": "https://www.clickfunnels.com/3-months-for-99?aff=e6c8188c8d1fd6503d933072a907f9ee63c97986faa0dbf5cd52abe04947b6fd",
+    "commission": "$38.80/mo recurring",
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "clickfunnels-main",
+    "name": "ClickFunnels Signup",
+    "category": "Funnel builder",
+    "headline": "Build a simple opt-in, bridge page, or sales flow for Shorts traffic.",
+    "cta": "Create a funnel account",
+    "url": "https://www.clickfunnels.com/signup-flow?aff=e6c8188c8d1fd6503d933072a907f9ee63c97986faa0dbf5cd52abe04947b6fd",
+    "commission": "Recurring affiliate commission",
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "one-funnel-away",
+    "name": "One Funnel Away",
+    "category": "Training",
+    "headline": "Use a guided challenge to map the offer, page, and follow-up sequence.",
+    "cta": "Join the challenge",
+    "url": "https://www.onefunnelaway.com/?aff=e6c8188c8d1fd6503d933072a907f9ee63c97986faa0dbf5cd52abe04947b6fd",
+    "commission": "Affiliate commission",
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "plr-funnels",
+    "name": "PLR Funnels",
+    "category": "Templates",
+    "headline": "Start from done-for-you funnel templates instead of a blank page.",
+    "cta": "Browse funnel templates",
+    "url": "https://www.plrfunnels.com/plr-wf?aff=e6c8188c8d1fd6503d933072a907f9ee63c97986faa0dbf5cd52abe04947b6fd",
+    "commission": "Affiliate commission",
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "im-all-in",
+    "name": "I'm All In",
+    "category": "Advanced training",
+    "headline": "A deeper ClickFunnels track for creators ready to scale the whole system.",
+    "cta": "See the premium track",
+    "url": "https://www.imallin.com/?aff=e6c8188c8d1fd6503d933072a907f9ee63c97986faa0dbf5cd52abe04947b6fd",
+    "commission": "Affiliate commission",
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "beats-store",
+    "name": "Beats for Sale",
+    "category": "Music licensing",
+    "headline": "Original beats and music releases for creators, artists, and short-form content.",
+    "cta": "Shop beats",
+    "url": "https://dmon9.github.io/mcgill-music-storefront/",
+    "commission": "Direct music storefront",
+    "featured": false,
+    "active": true
+  }
+]
